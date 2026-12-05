@@ -1,0 +1,17 @@
+! show running-config completo proporcionado por el usuario
+version 15.2
+hostname SW-20240860
+ip domain-name cis-lab.local
+login block-for 120 attempts 3 within 60
+no ip http server
+no ip http secure-server
+ip ssh version 2
+line vty 0 4
+ exec-timeout 5 0
+ login local
+ transport input ssh
+line vty 5 15
+ exec-timeout 5 0
+ login local
+ transport input ssh
+end

@@ -1,0 +1,13 @@
+﻿Equipo,Control,Recomendacion,Antes,Despues,Nota
+R1-20240860,01,SSH version 2,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+R1-20240860,02,Autenticacion local en todas las VTY,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+R1-20240860,03,Solo SSH permitido en todas las VTY,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+R1-20240860,04,Timeout VTY de 5 minutos o menos,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+R1-20240860,05,Bloqueo 3 intentos / 60 s / 120 s,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+R1-20240860,06,HTTP y HTTPS administrativos deshabilitados,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+SW-20240860,01,SSH version 2,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+SW-20240860,02,Autenticacion local en todas las VTY,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+SW-20240860,03,Solo SSH permitido en todas las VTY,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+SW-20240860,04,Timeout VTY de 5 minutos o menos,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+SW-20240860,05,Bloqueo 3 intentos / 60 s / 120 s,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original
+SW-20240860,06,HTTP y HTTPS administrativos deshabilitados,NO CUMPLE,CUMPLE,ANTES reconstruido; no es captura original

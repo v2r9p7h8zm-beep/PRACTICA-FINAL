@@ -1,0 +1,11 @@
+! Evidencia extraida de las capturas del usuario de show running-config
+hostname R1-20240860
+ip ssh version 2
+login block-for 120 attempts 3 within 60
+no ip http server
+no ip http secure-server
+line vty 0 4
+ exec-timeout 5 0
+ login local
+ transport input ssh
+end

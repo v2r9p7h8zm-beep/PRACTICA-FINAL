@@ -1,0 +1,43 @@
+INFORME COMPARATIVO DE HARDENING CIS-STYLE
+Equipos: R1-20240860 y SW-20240860
+Generado: 2026-12-04 23:29:08
+
+METODOLOGIA Y LIMITACIONES:
+La etapa ANTES es una linea base RECONSTRUIDA a partir de la indicacion del usuario
+de que los dispositivos estaban inicialmente sin hardening.
+No se dispone de archivos originales de show running-config anteriores a los cambios.
+Por tanto, los resultados ANTES representan el estado inicial descrito, no una captura historica.
+La etapa DESPUES se analiza con la evidencia actual suministrada para cada dispositivo.
+Este es un script personalizado CIS-style, no un escaneo oficial CIS-CAT ni certificacion CIS.
+El analisis de texto no prueba conectividad ni autenticacion efectiva.
+
+==================================================================
+EQUIPO: R1-20240860
+------------------------------------------------------------------
+CONTROL                                          ANTES      DESPUES   
+01. SSH version 2                                 NO CUMPLE  CUMPLE    
+02. Autenticacion local en todas las VTY          NO CUMPLE  CUMPLE    
+03. Solo SSH permitido en todas las VTY           NO CUMPLE  CUMPLE    
+04. Timeout VTY de 5 minutos o menos              NO CUMPLE  CUMPLE    
+05. Bloqueo 3 intentos / 60 s / 120 s             NO CUMPLE  CUMPLE    
+06. HTTP y HTTPS administrativos deshabilitados   NO CUMPLE  CUMPLE    
+
+Resumen R1-20240860: ANTES 0/6 | DESPUES 6/6
+
+==================================================================
+EQUIPO: SW-20240860
+------------------------------------------------------------------
+CONTROL                                          ANTES      DESPUES   
+01. SSH version 2                                 NO CUMPLE  CUMPLE    
+02. Autenticacion local en todas las VTY          NO CUMPLE  CUMPLE    
+03. Solo SSH permitido en todas las VTY           NO CUMPLE  CUMPLE    
+04. Timeout VTY de 5 minutos o menos              NO CUMPLE  CUMPLE    
+05. Bloqueo 3 intentos / 60 s / 120 s             NO CUMPLE  CUMPLE    
+06. HTTP y HTTPS administrativos deshabilitados   NO CUMPLE  CUMPLE    
+
+Resumen SW-20240860: ANTES 0/6 | DESPUES 6/6
+
+CONCLUSION:
+La comparacion muestra los controles descritos como ausentes en la linea base inicial
+y presentes en la evidencia de configuracion actual cuando corresponda.
+La etapa ANTES es reconstruida y debe presentarse como tal en el video y README.

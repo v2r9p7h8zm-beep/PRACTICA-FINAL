@@ -1,0 +1,7 @@
+! BASELINE RECONSTRUIDA - NO ES CAPTURA ORIGINAL
+! Segun lo indicado por el usuario, R1 estaba inicialmente sin hardening.
+hostname R1-20240860
+!
+line vty 0 4
+!
+end

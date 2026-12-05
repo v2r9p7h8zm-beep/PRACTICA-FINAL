@@ -1,0 +1,7 @@
+! BASELINE RECONSTRUIDA - NO ES CAPTURA ORIGINAL
+! Segun lo indicado por el usuario, SW-20240860 estaba inicialmente sin hardening.
+hostname SW-20240860
+!
+line vty 0 15
+!
+end
